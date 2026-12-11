@@ -1,22 +1,22 @@
 {
-  "name": "davideicardi.com",
+  "name": "davide.icardi.org",
   "version": "1.0.0",
-  "description": "davideicardi.com ==================",
+  "description": "davide.icardi.org",
   "main": "app.js",
   "scripts": {
     "start": "http-server ."
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/davideicardi/davideicardi.com.git"
+    "url": "git+https://github.com/davideicardi/davide.icardi.org.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/davideicardi/davideicardi.com/issues"
+    "url": "https://github.com/davideicardi/davide.icardi.org/issues"
   },
-  "homepage": "https://github.com/davideicardi/davideicardi.com#readme",
+  "homepage": "https://github.com/davideicardi/davide.icardi.org#readme",
   "devDependencies": {
-    "http-server": "0.12.1"
+    "http-server": "14.1.1"
   }
 }

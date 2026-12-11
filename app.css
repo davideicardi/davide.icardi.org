@@ -293,6 +293,31 @@ li.tech_python span {
 	background-image: url(images/python.png);
 }
 
+li.tech_postgresql span {
+	background-image: url(images/postgresql.png);
+}
+
+li.tech_graphql span {
+	background-image: url(images/graphql.png);
+}
+
+li.tech_aws span {
+	background-image: url(images/aws.png);
+}
+
+li.tech_azure span {
+	background-image: url(images/azure.png);
+}
+
+li.tech_googlecloud span {
+	background-image: url(images/googlecloud.png);
+}
+
+li.tech_patterns span {
+	background-image: url(images/book.png);
+}
+
+
 #boxOpenSource ul, #boxGists ul {
 	padding: 0;
 	margin: 5px 0 5px 0;
